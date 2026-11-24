@@ -39,16 +39,15 @@ Activity 1: I did parts of Unity Engine and Unity Coding. Link: https://docs.goo
 
 Activity 2: Henri was my partner again
 
-- What member variables does this class need?
+1. This class needs a [SerializeField] private float variable _speed, and then two private variables, one Boolean chasing to track if the bats should chase, and Transform player, to track the player Object.
   
-This class needs a [SerializeField] private float variable _speed, and then two private variables, one Boolean chasing to track if the bats should chase, and Transform player, to track the player Object.
-
-- What methods does this class need? Should it be something that Unity provides (like Start(), Update(), or a collision method), or one you write?
-  
-This class needs 3 methods, Update() which is provided by Unity, and then two methods we write ourselves, StartChase() and StopChase(). StartChase takes a Transform object and assigns that to the variable player and sets the boolean chasing to true, while StopChase sets the boolean chasing to false. In Update(), it will check if chasing is true, and if so, it will call MoveTowards to send the bat towards the player.
+2. This class needs 3 methods, Update() which is provided by Unity, and then two methods we write ourselves, StartChase() and StopChase(). StartChase takes a Transform object and assigns that to the variable player and sets the boolean chasing to true, while StopChase sets the boolean chasing to false. In Update(), it will check if chasing is true, and if so, it will call MoveTowards to send the bat towards the player.
 
 ### W8
 The code used global vector forward instead of local vector forward, thus not adjusting the muskrat's forward movement towards its current rotation and sending it always towards the global forward.
+
+### W9
+[Final 2D Project Diagram](https://docs.google.com/drawings/d/1daxP7CnPmRKzXxTnv2pYLJuWIU2sRbkGUbbG39SUqpo/edit?usp=sharing)
   
 ## Open-Source Assets
 ### W1
