@@ -48,6 +48,8 @@ The code used global vector forward instead of local vector forward, thus not ad
 
 ### W9
 [Final 2D Project Diagram](https://docs.google.com/drawings/d/1daxP7CnPmRKzXxTnv2pYLJuWIU2sRbkGUbbG39SUqpo/edit?usp=sharing)
+We didn't really assign fields, but I did parts of Objects, ObjectManager, Cat, UI, and their connectors.
+In class today, I built some of the environment for the level, the platforms, and I began coding the Player.
   
 ## Open-Source Assets
 ### W1
