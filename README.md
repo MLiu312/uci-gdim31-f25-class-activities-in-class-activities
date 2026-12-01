@@ -48,8 +48,14 @@ The code used global vector forward instead of local vector forward, thus not ad
 
 ### W9
 [Final 2D Project Diagram](https://docs.google.com/drawings/d/1daxP7CnPmRKzXxTnv2pYLJuWIU2sRbkGUbbG39SUqpo/edit?usp=sharing)
+
 We didn't really assign fields, but I did parts of Objects, ObjectManager, Cat, UI, and their connectors.
 In class today, I built some of the environment for the level, the platforms, and I began coding the Player.
+
+### W10
+<img width="2469" height="1173" alt="GDIM 31 2D Final" src="https://github.com/user-attachments/assets/868bb1aa-e649-4575-b5f1-13c8fb3a2c9f" />
+
+In class, I added the enum for rarity, adjusted the UI layout for points and the checklist, and started working on the explosion SFX for kicked items.
   
 ## Open-Source Assets
 ### W1
